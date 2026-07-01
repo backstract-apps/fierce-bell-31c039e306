@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fierce-bell-31c039e306-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: fierce-bell-31c039e306
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
